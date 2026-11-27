@@ -187,6 +187,4 @@ Design instrucional voltado para o ambiente corporativo moderno, abordando rotin
 Disponível para projetos freelancer ou fixos de autoria de materiais didáticos, design instrucional bilíngue, roteirização de OEDs, preparação e cotejo EN-PT e consultoria pedagógica para editoras, escolas bilíngues e EdTechs.
 
 * **LinkedIn:** [linkedin.com/in/suyannegomes](https://www.linkedin.com/in/suyannegomes/)
-* **E-mail:** suyggomes@gmail.com
-* **Telefone / WhatsApp:** (48) 98852-7832
 * **Localização:** Brasil | Remoto
